@@ -6,11 +6,11 @@ Some potential issues on the original source code:
 4. `rsx/object/*_class.cc`: `class` is a registered keyword in C++ and quite misleading.
 5. `rsx/core/memory.cc`: Shouldn't `if (addr > size)` be `if (addr >= size)`. Otherwise LV1 bug.
 6. `rsx/bus/ioif0.cc`: Inconsistent offset type `read/write_bar0*`. Could be LV1 bug.
-7. `rsx/objects/hash_table.cc`: Shouldn't `[...] & 0x3FF)` be `[...] & 0xFFF)`. Otherwise LV1 bug.
+7. `rsx/objects/hash_table.cc`: Shouldn't `[...] 0x3FF` be `[...] 0xFFF`. Otherwise LV1 bug.
 
 ---
 
-Suggestions:
+Suggestions to the original source code:
 
 1. Core device members include:
 ```
