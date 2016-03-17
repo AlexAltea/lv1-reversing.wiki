@@ -4,3 +4,4 @@ Some potential issues on the original source code:
 2. `rsx/core/context.cc`: `dma_obj = (void*)rsx_ctx->dma_0A0;` is overriden by the next line.
 3. `rsx/object/nv_class.cc`: `arg1` is the type of the NV object (i.e. 4097, 0039, 3089, etc.).
 4. `rsx/object/*_class.cc`: `class` is a registered keyword in C++ and quite misleading.
+5. `rsx/core/memory.cc`: Shouldn't `if (addr > size)` be `if (addr >= size)`. Otherwise bug.
