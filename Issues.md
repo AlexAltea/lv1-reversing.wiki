@@ -8,7 +8,7 @@ Some potential issues on the original source code:
 6. `rsx/bus/ioif0.cc`: Inconsistent offset type `read/write_bar0*`. Could be LV1 bug.
 7. `rsx/objects/hash_table.cc`: Shouldn't `[...] 0x3FF` be `[...] 0xFFF`. Otherwise LV1 bug.
 8. `rsx/device/graph.cc`: Maybe the loop with `0x28000400D04` register should be up to 15, not 14.
-
+9. `rsx/device/clock.cc`: Wrong comment: `// not clock 1 or 5, set default frequency: 100 MHz`.
 ---
 
 Suggestions to the original source code:
