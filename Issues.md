@@ -7,6 +7,7 @@ Some potential issues on the original source code:
 5. `rsx/core/memory.cc`: Shouldn't `if (addr > size)` be `if (addr >= size)`. Otherwise LV1 bug.
 6. `rsx/bus/ioif0.cc`: Inconsistent offset type `read/write_bar0*`. Could be LV1 bug.
 7. `rsx/objects/hash_table.cc`: Shouldn't `[...] 0x3FF` be `[...] 0xFFF`. Otherwise LV1 bug.
+8. `rsx/device/graph.cc`: Maybe the loop with `0x28000400D04` register should be up to 15, not 14.
 
 ---
 
