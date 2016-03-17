@@ -23,3 +23,7 @@ Suggestions to the original source code:
     rsx_device_fifo_t* dev_fifo;      // 0x0F8: RSX device fifo object
     rsx_device_audio_t* dev_audio;    // 0x100: RSX device audio object
 ```
+
+Questions about the original source code:
+
+1. Maybe `rsx_bus_ioif0_read_BAR0_by_offset` was meant to be the way for all other code to access BAR0. Because it's weird it's only referenced 3 times.
